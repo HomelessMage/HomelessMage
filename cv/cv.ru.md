@@ -2,91 +2,110 @@
 
 # Саид Гогушев
 
-**DevOps-инженер** · Linux · автоматизация развёртывания
+DevOps-инженер
 {.lead}
 
 Москва · удалённо, гибрид или офис · опыт 4,5 года
 {.meta}
 
-[said.gogushev@gmail.com](mailto:said.gogushev@gmail.com) ·
-[Telegram @homelessmage](https://t.me/homelessmage) ·
-[GitHub](https://github.com/HomelessMage) ·
-[Хабр Карьера](https://career.habr.com/homelessmage)
+[said.gogushev@gmail.com](mailto:said.gogushev@gmail.com) · [Telegram @homelessmage](https://t.me/homelessmage)
 {.contacts}
 
-## О себе
+Linux-инженер, 4,5 года в корпоративной инфраструктуре. Последний год автоматизирую
+развёртывание enterprise BI-платформы у заказчиков: около 50 инсталляций, в том числе
+в закрытых контурах без интернета. Дома держу собственную инфраструктуру 24/7.
+Ищу роль DevOps/SRE.
+{.summary}
 
-Linux-инженер, 4+ года в корпоративной инфраструктуре. Последний год автоматизирую
-развёртывание enterprise BI-платформы у заказчиков (около 50 инсталляций), в том числе
-в закрытых контурах без интернета. Ищу роль DevOps/SRE.
+## Навыки
 
-Homelab 24/7, им пользуются и друзья: Proxmox VE на ZFS, 20+ сервисов в Docker Compose,
-OpenWrt + nginx (TLS для 20+ поддоменов, split-DNS, WireGuard), мониторинг
-Prometheus/Grafana/cAdvisor/Uptime Kuma, CI/CD на Gitea + Jenkins, VPS на Debian за
-Cloudflare, 10+ игровых серверов на systemd и Docker. Основная ОС — Arch.
+Linux
+: Debian, Astra Linux, Arch · Bash · systemd · Python (базово)
+
+Контейнеры
+: Docker, Docker Compose · Kubernetes, k3s (базово)
+
+Автоматизация и CI/CD
+: Ansible · Gitea Actions · Jenkins (базово) · Git
+
+Мониторинг
+: Prometheus, Grafana, cAdvisor · Zabbix · Uptime Kuma
+
+Сети и веб
+: Nginx, Caddy · DNS · SSL/TLS · WireGuard · OpenWrt, Mikrotik
+
+Данные и приложения
+: PostgreSQL, SQL · WildFly
+
+Доступ и безопасность
+: SSO/OIDC (Keycloak) · LDAP · Active Directory · журналы аудита
+
+Виртуализация
+: Proxmox VE, ZFS · Hyper-V
 
 ## Опыт работы
 
 ### Сбер2В — Ведущий инженер сопровождения
 
-Январь 2026 — сейчас · Москва
+янв 2026 — сейчас · 1 год
 {.period}
 
-- Автоматизировал развёртывание BI-платформы: Bash, Docker, CI/CD на Gitea Actions
-- Автоматизирую настройку серверов на Ansible
-- Около 50 инсталляций у корпоративных заказчиков и на внутренних стендах, включая
-  закрытые контуры без интернета и Astra Linux; сопровождение от недели до полугода и дольше
-- Linux, WildFly, PostgreSQL: установка, обновления, миграции и обслуживание БД
-- Установка и траблшутинг продукта в Kubernetes (k3s)
-- Интеграции и безопасность: SSO по OIDC (интеграция с Keycloak), LDAP, SSL/TLS, журналы аудита
+- Автоматизировал развёртывание BI-платформы на Bash, Docker и Gitea Actions,
+  включая офлайн-установку для закрытых контуров; настройку серверов автоматизирую на Ansible
+- **~50 инсталляций** у корпоративных заказчиков и на внутренних стендах, в том числе
+  без интернета и на Astra Linux; сопровождение от недели до полугода и дольше
+- Внедрил docs-as-code: база знаний с ранбуками на MkDocs и публикацией через CI/CD.
+  Диагностика инцидентов стала **примерно в 5 раз быстрее**, онбординг ускорился
+- Linux, WildFly, PostgreSQL: установка, обновления, миграции и обслуживание БД;
+  установка и траблшутинг продукта в Kubernetes (k3s)
+- Интеграции и безопасность: SSO по OIDC через Keycloak, LDAP, SSL/TLS, журналы аудита
+- Инциденты 2–3 линии: разбор по логам, конфигурации и коду продукта, эскалация
+  в разработку вендора
 - Поднял и сопровождаю инженерные стенды команды; один из ключевых участников
   приёмо-сдаточных испытаний SaaS-версии продукта
-- Решаю инциденты 2–3 линии: диагностика по логам, конфигурации и коду продукта,
-  эскалация в разработку вендора
-- Внедрил docs-as-code: база знаний с ранбуками на MkDocs, публикация через CI/CD;
-  время диагностики инцидентов сократилось примерно в 5 раз, онбординг ускорился
 
-**Стек:** Linux, Astra Linux, Bash, Ansible, Docker, k3s, Gitea Actions, Git, PostgreSQL,
-WildFly, Nginx, Caddy, Keycloak
+Linux, Astra Linux, Bash, Ansible, Docker, k3s, Gitea Actions, Git, PostgreSQL, WildFly, Nginx, Caddy, Keycloak
 {.stack}
 
 ### Procter & Gamble — Инженер технической поддержки
 
-Июнь 2023 — декабрь 2025 · Москва
+июн 2023 — дек 2025 · 2 года 7 мес
 {.period}
 
 - Инциденты L2 в корпоративной инфраструктуре
-- Эскалация и разбор P1/P2-инцидентов совместно с международными NOC и SOC,
+- Эскалация и разбор P1/P2-инцидентов вместе с международными NOC и SOC,
   рабочий язык — английский
-- Управление учётными записями, группами и политиками доступа в Active Directory
+- Учётные записи, группы и политики доступа в Active Directory
 
-**Стек:** Active Directory, Windows, ITSM
+Active Directory, Windows, ITSM
 {.stack}
 
 ### qWell — Инженер технической поддержки
 
-Июль 2022 — июнь 2023 · Москва
+июл 2022 — июн 2023 · 1 год
 {.period}
 
-- Сопровождение инфраструктуры офиса на ~800 пользователей: рабочие станции
-  Windows/Linux, серверы, сеть Mikrotik
-- Администрирование IP-телефонии (Asterisk, FreePBX) и тонких клиентов (WTWare)
+- Инфраструктура офиса на **~800 пользователей**: рабочие станции Windows/Linux,
+  серверы, сеть на Mikrotik
+- IP-телефония (Asterisk, FreePBX) и тонкие клиенты (WTWare)
 - Мониторинг на Zabbix, виртуализация на Hyper-V
 
-**Стек:** Linux, Windows Server, Active Directory, Mikrotik, Hyper-V, Zabbix, Asterisk, FreePBX
+Linux, Windows Server, Active Directory, Mikrotik, Hyper-V, Zabbix, Asterisk, FreePBX
 {.stack}
 
-## Навыки
+## Homelab
 
-- **Продвинутый уровень:** Linux, Bash, Docker, Docker Compose, Git, Nginx, PostgreSQL
-- **Средний уровень:** CI/CD, Ansible, SQL, Prometheus, Grafana, Zabbix, Proxmox, ZFS, WildFly,
-  DNS, сети, Gitea, Astra Linux, LDAP, SSL/TLS
-- **Базовый уровень:** Jenkins, Kubernetes, Python, Keycloak, k3s
+Собственная инфраструктура, работает 24/7, ей пользуются и друзья.
+{.note}
 
-## Языки
+- Proxmox VE на ZFS, **20+ сервисов** в Docker Compose, **10+ игровых серверов** на systemd и Docker
+- Сеть на OpenWrt: nginx с TLS-терминацией для **20+ поддоменов**, split-DNS, WireGuard,
+  policy-based routing на nftables
+- Мониторинг на Prometheus, Grafana, cAdvisor и Uptime Kuma; CI/CD на Gitea и Jenkins
+- VPS на Debian за Cloudflare
+- Это резюме: исходник в Markdown, сборка HTML и PDF в GitHub Actions, публикация в GitHub Pages
 
-Русский — родной · Английский — B2, рабочий язык с международными NOC/SOC
+## Языки и образование
 
-## Образование
-
-Среднее · Гимназия № 1552, Москва, 2017
+- Английский B2 — рабочий язык с международными NOC/SOC; русский — родной
+- Среднее образование: Гимназия № 1552, Москва, 2017

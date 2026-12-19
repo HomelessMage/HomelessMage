@@ -2,6 +2,7 @@
 """Собирает резюме из cv/cv.ru.md в _site/index.html и _site/<PDF_NAME>."""
 import datetime
 import html
+import re
 import shutil
 import subprocess
 import sys
@@ -37,6 +38,25 @@ def updated_date() -> datetime.date:
     return datetime.date.today()
 
 
+JOB_RE = re.compile(
+    r"<h3>(?P<company>.*?) — (?P<role>.*?)</h3>\s*<p class=\"period\">(?P<period>.*?)</p>", re.S)
+STACK_RE = re.compile(r'<p class="stack">(.*?)</p>', re.S)
+
+
+def enhance(body: str) -> str:
+    """Шапки вакансий (компания, роль, сроки) и стек плашками."""
+    body = JOB_RE.sub(
+        lambda m: ('<header class="job">'
+                   f'<h3>{m["company"]} <span class="role">{m["role"]}</span></h3>'
+                   f'<span class="period">{m["period"]}</span></header>'),
+        body)
+    body = STACK_RE.sub(
+        lambda m: '<ul class="tags">' + "".join(
+            f"<li>{t.strip()}</li>" for t in m[1].split(",") if t.strip()) + "</ul>",
+        body)
+    return body
+
+
 def page(body: str, updated: datetime.date) -> str:
     date = f"{updated.day} {MONTHS[updated.month - 1]} {updated.year}"
     return f"""<!DOCTYPE html>
@@ -60,9 +80,9 @@ def page(body: str, updated: datetime.date) -> str:
 
 
 def main() -> int:
-    md = markdown.Markdown(extensions=["attr_list", "sane_lists", "smarty"],
+    md = markdown.Markdown(extensions=["attr_list", "def_list", "sane_lists", "smarty"],
                            extension_configs={"smarty": {"smart_quotes": False}})
-    body = md.convert(SOURCE.read_text(encoding="utf-8"))
+    body = enhance(md.convert(SOURCE.read_text(encoding="utf-8")))
 
     if OUT.exists():
         shutil.rmtree(OUT)
