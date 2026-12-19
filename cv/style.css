@@ -1,0 +1,120 @@
+:root {
+  --text: #1f2328;
+  --muted: #59636e;
+  --accent: #0b5cad;
+  --rule: #d1d9e0;
+  --bg: #ffffff;
+  --page-bg: #f3f4f6;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #e6e8eb;
+    --muted: #9aa4ae;
+    --accent: #6cb0ff;
+    --rule: #3a424b;
+    --bg: #181b20;
+    --page-bg: #0f1114;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html {
+  font-family: "Inter", "Noto Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--page-bg);
+}
+
+body { margin: 0; padding: 2rem 1rem; }
+
+.cv {
+  max-width: 50rem;
+  margin: 0 auto;
+  padding: 2.5rem 3rem;
+  background: var(--bg);
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.08);
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.toolbar { text-align: right; margin-bottom: -1rem; }
+.toolbar a {
+  display: inline-block;
+  padding: 0.3rem 0.8rem;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  font-size: 0.875rem;
+}
+
+.photo {
+  float: right;
+  width: 8.5rem;
+  height: 8.5rem;
+  margin: 1.5rem 0 1rem 1.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+h1 { font-size: 2.1rem; line-height: 1.2; margin: 1.5rem 0 0.3rem; }
+.lead { font-size: 1.15rem; margin: 0 0 0.3rem; }
+.meta, .period, footer { color: var(--muted); }
+.meta { margin: 0 0 0.6rem; }
+.contacts { margin: 0; }
+
+h2 {
+  clear: both;
+  font-size: 1.2rem;
+  margin: 2rem 0 0.8rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+h3 { font-size: 1.05rem; margin: 1.4rem 0 0.1rem; }
+.period { margin: 0 0 0.5rem; font-size: 0.95rem; }
+
+p, ul { margin: 0 0 0.7rem; }
+ul { padding-left: 1.2rem; }
+li { margin-bottom: 0.25rem; }
+.stack { font-size: 0.95rem; }
+
+footer {
+  margin-top: 2.5rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--rule);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 40rem) {
+  body { padding: 0; }
+  .cv { padding: 1.5rem 1.2rem; border-radius: 0; }
+  .photo { width: 6rem; height: 6rem; margin-left: 1rem; }
+  h1 { font-size: 1.7rem; }
+}
+
+/* PDF и печать: светлая тема, A4, без кнопки */
+@page { size: A4; margin: 14mm 16mm; }
+
+@media print {
+  :root {
+    --text: #1f2328;
+    --muted: #59636e;
+    --accent: #0b5cad;
+    --rule: #d1d9e0;
+    --bg: #ffffff;
+  }
+  html { font-size: 10.5pt; background: #fff; }
+  body { padding: 0; }
+  .cv { max-width: none; padding: 0; box-shadow: none; border-radius: 0; }
+  .toolbar { display: none; }
+  .photo { margin-top: 0; width: 7.5rem; height: 7.5rem; }
+  h1 { margin-top: 0; }
+  h2, h3 { break-after: avoid; }
+  h3 + .period { break-before: avoid; }
+  li { break-inside: avoid; }
+  footer { margin-top: 1.5rem; }
+}
