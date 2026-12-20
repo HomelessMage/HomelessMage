@@ -1,5 +1,3 @@
-![Саид Гогушев](photo.jpg){.photo}
-
 # Саид Гогушев
 
 DevOps-инженер
@@ -105,7 +103,6 @@ Linux, Windows Server, Active Directory, Mikrotik, Hyper-V, Zabbix, Asterisk, Fr
 - VPS на Debian за Cloudflare
 - Это резюме: исходник в Markdown, сборка HTML и PDF в GitHub Actions, публикация в GitHub Pages
 
-## Языки и образование
+## Языки
 
-- Английский B2 — рабочий язык с международными NOC/SOC; русский — родной
-- Среднее образование: Гимназия № 1552, Москва, 2017
+Английский B2 — рабочий язык с международными NOC/SOC · русский — родной
